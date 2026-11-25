@@ -40,10 +40,12 @@ a {
   align-items: center;
   font-family: 'Agdasima';
   font-size: 43px;
+  text-decoration-line: none; /*Gets rid of underline*/
+  transition: color 0.4s ease-in-out;
 }
-/*link colour will change when hovered over*/
+/*link colour will transition when hovered over*/
 .navLinks a:hover{
-  color: #ff8c00
+  color: #ff2200;
 }
 h1 {
     font-family: 'Agdasima';
